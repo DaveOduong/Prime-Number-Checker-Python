@@ -1,18 +1,42 @@
 # Prime Number Checker (Python)
 
-A simple command-line script in Python that determines whether a given integer is a prime number.
+A Python command-line program that checks whether an integer is prime.
 
 ## How It Works
 
-1. Prompts the user to enter an integer (`num`).
-2. Treats any number `<= 1` as **not prime** (by definition, prime numbers are integers greater than `1`).
-3. Tests potential divisors `i` from `2` up to `math.isqrt(num)` (the integer square root of `num`):
-   - If `num % i == 0`, `num` has a factor other than `1` and itself, so it is **not prime** and the loop stops early with `break`.
-   - If no divisor is found, `num` is **prime**.
+1. Prompts the user to enter an integer.
+2. Returns **not prime** for numbers less than or equal to 1.
+3. Checks for divisors from `2` up to the integer square root of the number using `math.isqrt()`.
+4. Stops immediately if a divisor is found.
+5. If no divisors are found, the number is classified as **prime**.
 
 ## Usage
 
-Save the script as `prime_checker.py` and run it with Python 3:
+Requires Python 3.
+
+Run the script:
 
 ```bash
-python prime_checker.py
+python primecheck.py
+```
+
+## Example
+
+```text
+Enter a number: 17
+17 is a prime number
+
+Enter a number: 21
+21 is not a prime number
+
+Enter a number: 1
+1 is not a prime number
+```
+
+## Technical Details
+
+- **Input validation:** Handles invalid integer input.
+- **Edge cases:** Correctly handles zero, negative numbers, and 1.
+- **Optimization:** Uses `math.isqrt()` to limit divisor checks to the square root of the input.
+- **Early termination:** Stops checking as soon as a divisor is found.
+- **Time complexity:** O(√n).
