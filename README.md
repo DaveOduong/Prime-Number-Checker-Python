@@ -29,6 +29,12 @@ Enter a number: 17
 Enter a number: 21
 21 is not a prime number
 
+Enter a number: 0
+0 is not a prime number
+
+Enter a number: -5
+-5 is not a prime number
+
 Enter a number: 1
 1 is not a prime number
 ```
